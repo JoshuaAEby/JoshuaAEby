@@ -14,18 +14,27 @@
 </div>
 
 
-### Nice to meet you, I'm Josh!
+### Hi, I'm Josh
 
-I'm a research scientist, theoretical physicist, and data-phile. Since completing my Ph.D in physics in 2017, I've worked in universities around the world to understand deep questions in fundamental physics, including questions in:
+I'm a research scientist and theoretical physicist moving into **AI safety research**, especially **interpretability**: understanding what neural networks represent internally and how reliably training finds those representations.
+
+By day I design and build ML algorithms for government R&D contracts at Infinity Labs. Before that I spent a decade in academic physics (Ph.D. 2017; Weizmann, Kavli IPMU, Stockholm) working on dark matter and cosmology, with 40+ papers, including a space-mission proposal published in *Nature Astronomy*.
+
+**Current work**
+
+- [**toy-models-reproduction**](https://github.com/JoshuaAEby/toy-models-reproduction): a reproduction and extension of Anthropic's *Toy Models of Superposition*.
+- [**wellness-app-public**](https://github.com/JoshuaAEby/wellness-app-public): a self-hosted health analytics app with LLM features whose outputs are checked against the data, and statistics built for n-of-1 data.
+
+I'm interested in bringing physics tools (phase diagrams, symmetry, metastability) to questions about how neural networks learn. Physics papers: [INSPIRE-HEP](https://inspirehep.net/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=_VcEY4wAAAAJ)
+
+**Past work**
+ 
+My physics work was in theoretical physics, answering question related to
 * **Cosmology**: What was the universe like shortly after its birth at the Big Bang?
 * **Astrophysics**: What is our galaxy made of, how does it interact, and how do we know?
 * **Particle physics phenomenology**: How can we discover *dark matter* by conducting sensitive experiments on (or near) the Earth?
 
-If you're interested in my work on fundamental physics, you may want to check out my profile on [Inspire-HEP](https://inspirehep.net/authors/1497168?ui-citation-summary=true&ui-exclude-self-citations=true) or on [Google Scholar](https://scholar.google.com/citations?hl=en&user=_VcEY4wAAAAJ).
-
-Beyond these large-scale questions, I'm interested in how to use data to tell a story: how do we uncover the secrets within large data sets to figure out what is true about the world? We can ask this question in medicine, law, industry, economics, finance, and just about everywhere else. The tools of data science are so widely applicable and, in today's age of machine learning and AI revolution, only becoming more powerful!
-
-With this in mind, I've decided to move back to the US and shift my focus in a more data-driven direction, using the talents I've picked up over the past decade to a more pragmatic purpose. In the coming months and years, I will expand this profile with repositories on a wide range of topics, hoping to share the resulting insights with the world.
+If you're interested in any of this, please see my published work above or reach out by sending me a message.
 
 <div align="middle">
   <img src="https://github.com/devicons/devicon/blob/master/icons/anaconda/anaconda-original-wordmark.svg" title="Anaconda" alt="Anaconda" width="40" height="40"/>&nbsp;
@@ -44,18 +53,3 @@ With this in mind, I've decided to move back to the US and shift my focus in a m
   <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="40" height="40"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/scikitlearn/scikitlearn-original.svg"  title="Scikitlearn" alt="Scikitlearn" width="40" height="40"/>&nbsp;
 </div>
-
-<!--
-**JoshuaAEby/JoshuaAEby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
