@@ -25,7 +25,7 @@ By day I design and build ML algorithms for government R&D contracts at Infinity
 - [**toy-models-reproduction**](https://github.com/JoshuaAEby/toy-models-reproduction): a reproduction and extension of Anthropic's *Toy Models of Superposition*.
 - [**wellness-app-public**](https://github.com/JoshuaAEby/wellness-app-public): a self-hosted health analytics app with LLM features whose outputs are checked against the data, and statistics built for n-of-1 data.
 
-I'm interested in bringing physics tools (phase diagrams, symmetry, metastability) to questions about how neural networks learn. Physics papers: [INSPIRE-HEP](https://inspirehep.net/) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=_VcEY4wAAAAJ)
+I'm interested in bringing physics tools (phase diagrams, symmetry, metastability) to questions about how neural networks learn. Physics papers: [INSPIRE-HEP](https://inspirehep.net/authors/1497168?ui-citation-summary=true) · [Google Scholar](https://scholar.google.com/citations?hl=en&user=_VcEY4wAAAAJ)
 
 **Past work**
  
